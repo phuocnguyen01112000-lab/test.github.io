@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đại Học ABC – Trang Chủ</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <style>
+        .banner {
+            height: 90vh;
+            padding: 120px 0;
+            color: white;
+            text-shadow: 1px 1px 5px black;
+            text-align: center;
+            position: relative;
+            background: linear-gradient(to bottom right, rgba(0,40,120,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1') center/cover;
+        }
+        .banner-content{
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(-50%); }
+        }
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+        .scrolled{
+            background-color: #ffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+    <script>
+    $(document).ready(function(){
+    $('.dropdown').hover(
+            function() {
+                $(this).addClass('show');
+                $(this).find('.dropdown-menu').addClass('show');
+            },
+            function() {
+                $(this).removeClass('show');
+                $(this).find('.dropdown-menu').removeClass('show');
+            }
+            );
+        });
+    </script>
+<script>
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 60) {
+            $('nav').addClass('scrolled');
+        } else {
+            $('nav').removeClass('scrolled');
+        }
+    });
+</script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><img src="img/logo.png" alt="Đại Học Sư phạm Thành phố Hồ Chí Minh" style="height:40px; margin-right:10px;">HCMUE</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="#">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Tuyển sinh</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tintuc.html">Tin tức-Sự kiện</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Đăng nhập</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="banner">
+        <div class="banner-content">
+            <h1 class="display-4 fw-bold">Chào mừng đến với Đại Học Sư phạm Thành phố Hồ Chí Minh</h1>
+            <p class="lead">Nơi xây dựng tri thức – khởi tạo tương lai của bạn.</p>
+        </div>
+    </section>
+    <section class="container my-5">
+        <h2 class="section-title text-center">Giới thiệu trường</h2>
+        <p class="text-center fs-5">
+            Là một trong 22 trường đại học trọng điểm quốc gia, Đại Học Sư phạm Thành phố Hồ Chí Minh (HCMUE) tự hào là nơi đào tạo nguồn nhân lực chất lượng cao cho ngành giáo dục và các lĩnh vực khoa học khác. Với đội ngũ giảng viên giàu kinh nghiệm, chương trình đào tạo tiên tiến và môi trường học tập hiện đại, HCMUE cam kết mang đến cho sinh viên những trải nghiệm học tập tốt nhất, giúp họ phát triển toàn diện cả về kiến thức lẫn kỹ năng.
+        </p>
+    </section>
+    <section class="container my-5">
+    <h2 class="section-title text-center">Ngành đào tạo nổi bật</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="img/cntt.png" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Công Nghệ Thông Tin</h5>
+                    <p class="card-text">Đào tạo kỹ sư IT theo chuẩn quốc tế, bám sát thực tế doanh nghiệp.</p>
+                    <a href="cntt.html" class="btn btn-primary">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="img/suphamtoan.png" class="card-img-top" height="238px">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Sư Phạm Toán</h5>
+                    <p class="card-text">Đào tạo giáo viên Toán vững chuyên môn, tư duy logic và khả năng ứng dụng phương pháp giảng dạy hiện đại vào thực tiễn.</p>
+                    <a href="suphamtoan.html" class="btn btn-primary">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="img/tienganh.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Ngôn Ngữ Anh</h5>
+                    <p class="card-text">Rèn luyện năng lực tiếng Anh toàn diện, kỹ năng giao tiếp – biên phiên dịch và kiến thức văn hoá phục vụ học tập, giảng dạy và nghề nghiệp.</p>
+                    <a href="suphamtienganh.html" class="btn btn-primary">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <section class="container my-5">
+        <h2 class="section-title text-center">Tin tức đáng chú ý</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/cntt.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Công Nghệ Thông Tin</h5>
+                        <p class="card-text">Đào tạo kỹ sư IT theo chuẩn quốc tế, bám sát thực tế doanh nghiệp.</p>
+                        <a href="#" class="btn btn-primary">Xem thêm</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/suphamtoan.png" class="card-img-top" height="238px">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Sư Phạm Toán</h5>
+                        <p class="card-text">Trang bị tư duy quản trị, kỹ năng lãnh đạo và vận hành doanh nghiệp.</p>
+                        <a href="#" class="btn btn-primary">Xem thêm</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/tienganh.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Ngôn Ngữ Anh</h5>
+                        <p class="card-text">Chương trình đào tạo chuẩn quốc tế, giảng viên có kinh nghiệm.</p>
+                        <a href="#" class="btn btn-primary">Xem thêm</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-primary text-light py-4 mt-5">
+        <div class="container">
+            <div class="row text-start">
+                <div class="col-md-4 mb-3">
+                    <h3>📍 Địa chỉ</h3>
+                    <p><strong>Cơ sở chính</strong>280 An Dương Vương, Phường Chợ Quán, Thành Phố Hồ Chí Minh</p>
+                    <p><strong>Các cơ sở khác: </strong>
+                    <ul>    
+                        <li>Cơ sở 2: 222 Lê Văn Sỹ, Phường Nhiêu Lộc, Thành phố Hồ Chí Minh</li>
+                        <li>Phân hiệu Long An: Số 934 Quốc lộ 1A, Phường Khánh Hậu, Tỉnh Tây Ninh</li>
+                    </ul>
+                </p>
+                </div>
+            </div>
+        </div>
+    </footer>     
+</body>
+</html>
